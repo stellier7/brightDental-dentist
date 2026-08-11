@@ -1,16 +1,4 @@
-// Soft parallax on hero art, tied to scroll position
 (function () {
-  var heroArt = document.querySelector('.arc-ring');
-  var heroSection = document.querySelector('.hero');
-  function onScroll() {
-    var y = window.scrollY;
-    if (heroArt && heroSection && y < heroSection.offsetHeight + 200) {
-      heroArt.style.transform =
-        'translateY(' + y * 0.18 + 'px) scale(' + (1 + y * 0.0002) + ')';
-    }
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
-
   // Reveal-on-scroll for cards
   var revealEls = document.querySelectorAll(
     '.service-card, .review-card, .info-panel, .team-card'
