@@ -62,13 +62,21 @@
           </linearGradient>
         </defs>
         <rect width="400" height="400" fill="url(#heroGlow)"/>
-        <circle class="hero-orb hero-orb-a" cx="300" cy="110" r="78" fill="url(#heroOrb)"/>
-        <circle class="hero-orb hero-orb-b" cx="96" cy="300" r="64" fill="#4a9fd4" opacity="0.16"/>
-        <circle class="hero-orb hero-orb-c" cx="330" cy="310" r="36" fill="#1B4F8A" opacity="0.12"/>
-        <path class="hero-arc" d="M70 250 C 140 140, 260 140, 330 250" stroke="#1B4F8A" stroke-width="7" fill="none" stroke-linecap="round"/>
-        <path class="hero-arc hero-arc-mid" d="M100 270 C 150 190, 250 190, 300 270" stroke="#4a9fd4" stroke-width="6" fill="none" stroke-linecap="round"/>
-        <path class="hero-arc hero-arc-inner" d="M130 285 C 165 230, 235 230, 270 285" stroke="#1a3d6e" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.55"/>
-        <g transform="translate(200 118)">
+        <g class="hero-layer" data-depth="0.08">
+          <circle class="hero-orb hero-orb-a" cx="300" cy="110" r="78" fill="url(#heroOrb)"/>
+        </g>
+        <g class="hero-layer" data-depth="0.18">
+          <circle class="hero-orb hero-orb-b" cx="96" cy="300" r="64" fill="#4a9fd4" opacity="0.16"/>
+        </g>
+        <g class="hero-layer" data-depth="0.28">
+          <circle class="hero-orb hero-orb-c" cx="330" cy="310" r="36" fill="#1B4F8A" opacity="0.12"/>
+        </g>
+        <g class="hero-layer hero-layer-arcs" data-depth="0.4">
+          <path class="hero-arc" d="M70 250 C 140 140, 260 140, 330 250" stroke="#1B4F8A" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <path class="hero-arc hero-arc-mid" d="M100 270 C 150 190, 250 190, 300 270" stroke="#4a9fd4" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path class="hero-arc hero-arc-inner" d="M130 285 C 165 230, 235 230, 270 285" stroke="#1a3d6e" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.55"/>
+        </g>
+        <g class="hero-layer" data-depth="0.55" transform="translate(200 118)">
           <g class="hero-tooth">
             <path d="M0 -34 C 14 -34, 22 -22, 22 -8 C 22 10, 16 28, 8 38 C 4 43, -4 43, -8 38 C -16 28, -22 10, -22 -8 C -22 -22, -14 -34, 0 -34 Z" fill="none" stroke="#1B4F8A" stroke-width="5" stroke-linejoin="round"/>
             <path d="M10 -40 L16 -50 M18 -36 L26 -44 M22 -28 L32 -32" stroke="#4a9fd4" stroke-width="3.5" stroke-linecap="round"/>
